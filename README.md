@@ -7,14 +7,14 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-## Aktualisierung von 0.4.3 auf 0.4.4
+## Aktualisierung von 0.4.4 auf 0.4.5
 
 1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
 2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
 3. Sicherung bestätigen und einmal „Update installieren“ wählen. Hosting und installierter Shop werden automatisch mitgeprüft und aktualisiert. Ein deaktivierter Shop bleibt deaktiviert.
-4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen. Das separate Menü entfällt. Alte Lesezeichen führen ins Update-Center.
+4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen. Fehlerseite und Rechtslinks prüfen. Bei installiertem Shop auch Suche und Filter testen.
 5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.3-to-0.4.4.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.4-to-0.4.5.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Der Shop wird über shop-0.4.4.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
+Der Shop wird über shop-0.4.5.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
