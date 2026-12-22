@@ -7,10 +7,14 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-## Aktualisierung von 0.4.2 auf 0.4.3
+## Aktualisierung von 0.4.3 auf 0.4.4
 
-Vorab die vollständige Installation einschließlich versteckter Dateien und Datenbank sichern. Als Eigentümer den Wartungsmodus aktivieren und im Update-Center das Update prüfen und installieren. Die Seite bis zur Bestätigung des Komponentenabgleichs geöffnet lassen. Bei einer Unterbrechung den Abgleich wiederholen. Erst nach erfolgreicher Prüfung den Wartungsmodus beenden.
+1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
+2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
+3. Sicherung bestätigen und einmal „Update installieren“ wählen. Hosting und installierter Shop werden automatisch mitgeprüft und aktualisiert. Ein deaktivierter Shop bleibt deaktiviert.
+4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen. Das separate Menü entfällt. Alte Lesezeichen führen ins Update-Center.
+5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Der signierte Katalog enthält das Hosting-Layout und bindet das passende Shop-Paket per Prüfsumme. Der automatische Abruf verwendet shop-0.4.3.cms. Der installierte Shop wird auch im deaktivierten Zustand aktualisiert. Ohne Shop erfolgt der Abruf bei der ersten Aktivierung.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.3-to-0.4.4.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Für ein manuelles Update zuerst catalog.cms und core-0.4.2-to-0.4.3.cms prüfen. Bei fehlender Verbindung anschließend unter „Hosting und Shop aktualisieren“ layout.cms und bei installiertem Shop oder vorhandenem Offline-Paket shop.cms verwenden. Keine Setup-Datei ins Webverzeichnis kopieren.
+Der Shop wird über shop-0.4.4.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
