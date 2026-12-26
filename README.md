@@ -7,14 +7,14 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-## Aktualisierung von 0.4.12 auf 0.4.13
+## Aktualisierung von 0.4.13 auf 0.4.14
 
 1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
 2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
 3. Sicherung bestätigen und einmal „Update installieren“ wählen. Hosting und installierter Shop werden automatisch mitgeprüft und aktualisiert. Ein deaktivierter Shop bleibt deaktiviert.
-4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen. Produktübersicht ohne Energielabels und Detailseite mit Energieklassen und Produktdatenblatt prüfen.
+4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen. Die optionalen Integrationen unter Einstellungen erfordern MFA und HTTPS. XML bleibt Standard. Vor Live-Nutzung EPREL-Modellpfad und Google-Datenquelle prüfen.
 5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.12-to-0.4.13.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.13-to-0.4.14.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Der Shop wird über shop-0.4.13.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
+Der Shop wird über shop-0.4.14.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
