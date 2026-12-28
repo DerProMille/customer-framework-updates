@@ -7,9 +7,9 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-Das CMS zeigt das eigene Website-Logo und neue Symbole. API-Einstellungen finden Sie in den Einstellungen, Sicherheitsprüfungen unter Einstellungen → Sicherheit.
+Ratgeber und Vergleich einzeln schaltbar. Neue Balkenvergleiche und Zeitleisten. Einfachere Registrierung, verlinkte Hinweise an der Kasse und klarer Bestellbutton.
 
-## Aktualisierung von 0.4.15 auf 0.4.16
+## Aktualisierung von 0.4.16 auf 0.4.17
 
 1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
 2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
@@ -17,6 +17,6 @@ Das CMS zeigt das eigene Website-Logo und neue Symbole. API-Einstellungen finden
 4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen.
 5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.15-to-0.4.16.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.16-to-0.4.17.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Der Shop wird über shop-0.4.16.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
+Der Shop wird über shop-0.4.17.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
