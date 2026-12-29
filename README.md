@@ -7,9 +7,9 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-Wartungsmodus mit Status im Admin-Header und kompakten Einstellungen. Zum Umschalten im Dashboard die Taste 1,2 Sekunden halten. Die Besuchernachricht bleibt erhalten.
+Neue Bestellansicht mit Zahlungs- und Lieferstatus, kurzen Bestellnummern für neue Bestellungen sowie Sammel- und Teilsendungen. Im Wartungsmodus entfällt der Startseitenlink für Besucher.
 
-## Aktualisierung von 0.4.20 auf 0.4.21
+## Aktualisierung von 0.4.21 auf 0.4.22
 
 1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
 2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
@@ -17,6 +17,6 @@ Wartungsmodus mit Status im Admin-Header und kompakten Einstellungen. Zum Umscha
 4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen.
 5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.20-to-0.4.21.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.21-to-0.4.22.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Der Shop wird über shop-0.4.21.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
+Der Shop wird über shop-0.4.22.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
