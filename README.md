@@ -7,9 +7,9 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-SEO für die Shop-Startseite mit Titel, Meta-Beschreibung, Suchvorschau, Social-Media-Vorschau und Einstellungen für Suchmaschinen. Bestehende Tab-Titel bleiben als Ersatz erhalten.
+Shop-Startseite mit sichtbarer Hauptüberschrift, optionaler verschiebbarer Einleitung und SEO-Prüfung. Ohne eigene H1 erscheint der Seitentitel.
 
-## Aktualisierung von 0.4.17 auf 0.4.18
+## Aktualisierung von 0.4.18 auf 0.4.19
 
 1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
 2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
@@ -17,6 +17,6 @@ SEO für die Shop-Startseite mit Titel, Meta-Beschreibung, Suchvorschau, Social-
 4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen.
 5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.17-to-0.4.18.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.18-to-0.4.19.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Der Shop wird über shop-0.4.18.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
+Der Shop wird über shop-0.4.19.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
