@@ -7,9 +7,9 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-Eigene Seitentitel für CMS-Unterseiten, korrekte Zahlungsart auf neuen Rechnungen und ein frei wählbarer Absendername für Shop-E-Mails unter Zahlungen → Allgemein.
+Personalisierbares Dashboard mit sieben Kacheln, kontoweiter Synchronisierung und eigener Modulübersicht. Die Shop-Kachel zeigt offene Bestellungen und den Öffnungsstatus.
 
-## Aktualisierung von 0.4.23 auf 0.4.24
+## Aktualisierung von 0.4.24 auf 0.4.25
 
 1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
 2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
@@ -17,6 +17,6 @@ Eigene Seitentitel für CMS-Unterseiten, korrekte Zahlungsart auf neuen Rechnung
 4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen.
 5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.23-to-0.4.24.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.24-to-0.4.25.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Der Shop wird über shop-0.4.24.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
+Der Shop wird über shop-0.4.25.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
