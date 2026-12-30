@@ -7,9 +7,9 @@
 
 Für den erstmaligen Umstieg von 0.1.4 wird zusätzlich das Startarchiv vom Herausgeber benötigt. Das Archiv mit dem Vertrauensanker getrennt vom öffentlichen Paket beziehen. Vor jeder Installation Datenbank und Website sichern. Bei Konflikten den Betreiber kontaktieren.
 
-Kompakteres Dashboard mit vier Kacheln pro Desktop-Zeile und vier gleich breiten Modulplätzen. Auf kleineren Bildschirmen passt sich die Spaltenzahl dem verfügbaren Platz an.
+Neue optionale Dashboard-Kachel „Dateien & Medien“ mit Direktzugriff auf PHP, CSS, JavaScript, Fotos und Videos. Sie liegt zunächst im Regal unter „Dashboard bearbeiten“. Die bisherigen Kacheln bleiben erhalten.
 
-## Aktualisierung von 0.4.26 auf 0.4.27
+## Aktualisierung von 0.4.27 auf 0.4.28
 
 1. Dateien und Datenbank vollständig sichern. Wartungsmodus aktivieren und als Eigentümer anmelden.
 2. Im Update-Center nach der Veröffentlichung die Freigabe prüfen. Bei Konflikten abbrechen.
@@ -17,6 +17,6 @@ Kompakteres Dashboard mit vier Kacheln pro Desktop-Zeile und vier gleich breiten
 4. Bei Bedarf im Update-Center den Komponentenabgleich wiederholen.
 5. Funktionen prüfen, Wartungsmodus deaktivieren und Website öffentlich testen.
 
-Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.26-to-0.4.27.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
+Bei fehlender Verbindung im Update-Center unter „Manueller Upload“ zuerst catalog.cms importieren. Danach core-0.4.27-to-0.4.28.cms und bei installiertem Shop zusätzlich shop.cms im selben Prüfformular auswählen. Das Layout ist im signierten Katalog enthalten.
 
-Der Shop wird über shop-0.4.27.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
+Der Shop wird über shop-0.4.28.cms bezogen. Ohne installierten Shop erfolgt der Abruf erst bei der Aktivierung.
